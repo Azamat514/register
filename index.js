@@ -1,4 +1,3 @@
-// CSS kodni JS ichida qo‘shish
 const style = document.createElement("style");
 style.textContent = `
 * {
@@ -90,12 +89,6 @@ input {
     font-family: Arial, Helvetica, sans-serif;
     padding-top: 50px;
 }
-.facebook{
-    width: 150px;
-    height: 130px;
-    
-    gap: 10px;
-}
 
 .buyam_text{
     display: flex;
@@ -104,3 +97,8 @@ input {
 }
 `;
 document.head.appendChild(style);
+
+
+document.getElementById("createAccount").addEventListener("click", function() {
+  alert("Siz ro'yxatdan o'tdingiz!");
+});
